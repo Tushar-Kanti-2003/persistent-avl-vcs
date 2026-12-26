@@ -1,0 +1,11 @@
+ADD notes.txt "first draft"
+ADD todo.txt "buy milk"
+COMMIT "start"
+CREATE_BRANCH edit
+MODIFY notes.txt "second draft"
+DELETE todo.txt
+ADD ideas.txt "new project"
+COMMIT "edits"
+DIFF 1 2
+CHANGE_BRANCH main
+LIST

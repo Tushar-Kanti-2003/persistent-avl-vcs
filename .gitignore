@@ -1,0 +1,20 @@
+# build and editor files
+__pycache__/
+*.pyc
+*.o
+*.out
+*.exe
+*.class
+.vscode/
+
+# submission files: these carry entry numbers
+*.pdf
+*.doc
+*.docx
+*.zip
+report.txt
+group.txt
+
+# keys
+*.pem
+*.key
